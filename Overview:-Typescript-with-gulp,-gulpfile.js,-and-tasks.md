@@ -1,8 +1,7 @@
-# Overview: Typescript with gulp, gulpfile.js, and tasks
 While using the built-in tsc build system works well for relatively simple projects, I prefer gulp for anything more complex.
 I assume grunt works just as well, but gulp is the one I've opted for here.
 
-#### gulp and tasks.json
+## gulp and tasks.json
 
 To build with gulp, you need a tasks.json file which tells VS Code what to do when you start a build.
 There plenty of resources out there on how to get it set up, but here's a snippet from this project's tasks.json file.
@@ -28,7 +27,7 @@ You can see the command ('gulp') as well as the task ('build-all') which will ge
 * Resource: [Gulp documentation](https://github.com/gulpjs/gulp/blob/master/docs/README.md)
 * Resource: [Tasks in VS Code](https://code.visualstudio.com/Docs/editor/tasks)
 
-#### Tasks
+## Tasks
 
 When the build task is started, Gulp will automatically look for a file called 'gulpfile.js' in your root folder and run the 
 named task ('build-all') from that file.
@@ -64,7 +63,7 @@ That said, see the section [Tasks, runSeries and runParallel](#tasks-runseries-a
 * Resource: [Tasks schema on VS Code site](https://code.visualstudio.com/docs/editor/tasks_appendix)
 * Resource: [Why you shouldn't even ask 'can I pass parameters to a task using run-sequence?'](https://github.com/OverZealous/run-sequence/issues/68)
 
-#### Gulpfile.ts and splitting gulpfiles
+## Gulpfile.ts and splitting gulpfiles
 ***TODO: It's possible to use Typescript for gulpfile but I haven't explored that yet***
 * Resource: [gulpfile.ts npm plugin](https://www.npmjs.com/package/gulpfile.ts)
 * Resource: [creating a gulpfile using typescript](https://medium.com/@pleerock/create-a-gulpfile-and-write-gulp-tasks-using-typescript-f08edebcac57)
