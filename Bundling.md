@@ -1,6 +1,4 @@
-# Bundling
-
-## Ways to bundle
+# Ways to bundle
 Project output is automatically bundled into a single js file.
 
 In addition, ProjectGroups can have all of their projects' outputs bundled into one file.
@@ -11,7 +9,7 @@ Finally, Projects from different ProjectGroups can be bundled via Aggregate Bund
 
 ***TODO: Details***
 
-## Internal Namespaces vs External modules
+# Internal Namespaces vs External modules
 
 ***TODO: The following is my unvetted assumption on how things work based on what I've seen***
 
