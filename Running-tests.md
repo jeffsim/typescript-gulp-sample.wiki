@@ -1,4 +1,3 @@
-# Running tests
 ***TODO: This section***
 
   - Wallaby
