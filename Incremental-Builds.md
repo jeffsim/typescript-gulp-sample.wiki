@@ -5,7 +5,7 @@
     - This is what I naively started with.
     - Works great in lot of situations; but not a typescript one
     - Reason: typescript compiler needs all .ts files, not just changed ones
-  - What to do: two things:
+  - What to do instead: two things:
     - Using gulp.watch for file-level modification checking
       - How it works: always-running task keeps state between builds, allowing it to maintain some info between runs.  What info? It's magic!
       - What you get: file-level checks.  ~15% perf improvement in this sample, likely more in 'real' projects (the claim is 50% reduction in compile time)
