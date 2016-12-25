@@ -31,8 +31,9 @@ Reference: [Typescript 2.1 what's new](https://github.com/Microsoft/TypeScript/w
 
 ## Why not just use "declaration:true" in tsconfig.json to get d.ts files?
 
-It doesn't work with allowJS: true.  I want that for some reason...
-TODO: remember why.
+Two reasons:
+1. It doesn't work with allowJS: true, which is needed if you want to include pre-existing .js files in your bundle
+2. Because I couldn't get it to work yet w/ everything else.  Still trying!
 
 ## Want to access a global variable from another file?
 
