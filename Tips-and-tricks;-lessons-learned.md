@@ -61,6 +61,7 @@ See the section above on incremental builds for why you don't.  But if you *do*,
 Option 1: Use [gulp-changed-in-place](https://github.com/alexgorbatchev/gulp-changed-in-place)
 * Pro: Does what it says it does
 * Con: Uses expensive hashes instead of checking modification time.  On the plus side, that's probably a safer way to go in some edge cases.
+* Con: Doesn't work with Typescript.
 
 Option 2: Check out the commented-out filterToChangedFiles function in this project's gulpfile.js.
 * Pro: Uses faster timestamp comparison.
