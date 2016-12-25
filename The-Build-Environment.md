@@ -21,25 +21,25 @@ The following folders are specific to the 'duality' project, and demonstrate a v
 
 And finally, the moreExampleBuildEnvs folder includes other examples of how to set up the build environment
 
-## Build-related files
+# Build-related files
 
 ***TODO: buildUtils.js etc***
 
-### buildConfig.js
+## buildConfig.js
 
 This file sits in the root of your build environment, alongside gulpfile.js.  It's loaded at the start of the build process,
 and defines everything about building your project.  **This should be the only file that you have to change**.
 
-## The Project System
+# The Project System
 
 The project system in this build environment supports a variety of self-contained projects as well as dependencies between them.
 
-## ProjectGroups and Projects
+# ProjectGroups and Projects
 ProjectGroups and Projects are the core top-level containers for the build system.
 They are custom concepts created in this gulpfile; gulp has no built-in concept of projects.
 One gulpfile compiles all of the Projects in all of the ProjectGroups.
 
-### ProjectGroups
+## ProjectGroups
 A ProjectGroup is a collection of Projects. A ProjectGroup contains information that pertains to all Projects in the group;
 e.g. whether or not they are libraries, common files used by all of them, etc.  editor, plugins, tests, and samples are all examples of ProjectGroups.
 
@@ -56,7 +56,7 @@ Here's the structure of ProjectGroup:
 | *commonFiles* | string[] \(optional) | List of files that should be including in compilation of all projects in the ProjectGroup.  e.g. All Tests include tests/typings/*.d.ts |
 | *projects* | Project[] | List of Projects within the ProjectGroup |
 
-### Projects
+## Projects
 Projects are the 'meat' of the system.  They come in two varieties; application projects and library projects.  Each project
 is self-contained (but can contain dependencies on other previously-built projects).
 
@@ -71,7 +71,7 @@ Structure of Project object:
 | *files* | string[] | List of files to compile; relative to project path.  If unspecified, defaults to '["**/*.ts"]', which == all TS files in the project folder.
 
 
-## Programmatic API for Project and ProjectGroup creation
+# Programmatic API for Project and ProjectGroup creation
 A build configuration can be defined using a JS object, as shown in the simpleLibraryAndApp sample:
 
 ```
