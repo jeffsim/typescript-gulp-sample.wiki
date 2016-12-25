@@ -1,4 +1,3 @@
-# taskTracker
 Simple way to output task start and end times using gulp's formatting.  Useful since I jump
 out of tasks and into functions pretty quickly in this project because parameters are nice (DRY, you know?)
 
