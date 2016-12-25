@@ -1,5 +1,3 @@
-# Tasks, runSeries and runParallel
-
 ***TODO: This section***
 
   - &quot;I want to pass parameters to my task rather than have do-thing-project1, do-thing-project2, do-thing-project3&quot;
