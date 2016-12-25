@@ -1,4 +1,3 @@
-# Tips and tricks; lessons learned
 Things that I discovered or worked out as I was creating this project.
 
 Note: all are as of time of writing.  Thx to internet reality, likely out of date by the time you read this.  Hello future reader!
