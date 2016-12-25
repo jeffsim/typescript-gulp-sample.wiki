@@ -66,6 +66,7 @@ Option 1: Use [gulp-changed-in-place](https://github.com/alexgorbatchev/gulp-cha
 Option 2: Check out the commented-out filterToChangedFiles function in this project's gulpfile.js.
 * Pro: Uses faster timestamp comparison.
 * Con: Not tested against scenarios like deleted files.
+* Con: Also doesn't work with Typescript.
 
 ## Want to see what files are in the current stream?
 See the outputFilesInStream function in this project's buildUtils.js.  It can be used like this:
