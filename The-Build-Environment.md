@@ -1,5 +1,3 @@
-# The build environment
-
 ## Folders
 
 These are the folders that exist or are created by this build environment.
