@@ -1,5 +1,3 @@
-# Debugging the gulpfile
-
 Here's how to debug the build environment itself; add the following to launch.json's configurations group, and then select
 the 'node gulp.js' option from VS Code's debug dropdown, drop a breakpoint into gulpfile.js, and build.
 ```
