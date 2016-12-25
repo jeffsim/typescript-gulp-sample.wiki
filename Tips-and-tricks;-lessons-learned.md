@@ -3,11 +3,6 @@ Things that I discovered or worked out as I was creating this project.
 
 Note: all are as of time of writing.  Thx to internet reality, likely out of date by the time you read this.  Hello future reader!
 
-## problemMatchers don't work with output window
-* Q: Why isn't tsc problem matcher working?
-* A: Because pattern matchers don't (yet) apply to output window, which only works with absolute paths
-* SEE: [https://github.com/Microsoft/vscode/issues/6217](https://github.com/Microsoft/vscode/issues/6217)
-
 ## Chrome's massively annoying "Restore pages?" dialog
 Does Chrome complain every time you stop and restart debugging with a dialog about not shutting down correctly?
 <br/>
@@ -67,6 +62,11 @@ Option 2: Check out the commented-out filterToChangedFiles function in this proj
 * Pro: Uses faster timestamp comparison.
 * Con: Not tested against scenarios like deleted files.
 * Con: Also doesn't work with Typescript.
+
+## problemMatchers don't work with output window
+* Q: Why isn't tsc problem matcher working?
+* A: Because pattern matchers don't (yet) apply to output window, which only works with absolute paths
+* SEE: [https://github.com/Microsoft/vscode/issues/6217](https://github.com/Microsoft/vscode/issues/6217)
 
 ## Want to see what files are in the current stream?
 See the outputFilesInStream function in this project's buildUtils.js.  It can be used like this:
