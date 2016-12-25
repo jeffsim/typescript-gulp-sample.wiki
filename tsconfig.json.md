@@ -1,5 +1,3 @@
-# tsconfig.json
-
 ***TODO: This section***
 
   - Different approaches; one top level, one per projectgroup (eg the tests projectgroup does this),
