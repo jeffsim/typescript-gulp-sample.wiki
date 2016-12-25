@@ -1,4 +1,3 @@
-# Build Settings
 The following settings are defined in buildConfig.js:
     
 ```
