@@ -1,4 +1,3 @@
-# Incremental Builds
 ***TODO: This section***
 
   - What not to do: gulp-changed-in-place
