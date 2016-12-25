@@ -1,5 +1,3 @@
-# Ordering files for typescript build
-
 Imagine that you have the following files:
 
 ```
@@ -49,7 +47,7 @@ class, it can't.
 So, either way: when compiling Typescript, you need to order your classes so that base classes come first.  You have a couple of
 options here:
 
-#### Option 1: Specify the order in build.
+### Option 1: Specify the order in build.
 
 e.g. Instead of:
 
@@ -64,12 +62,12 @@ This works, but in an eye-roll-y sort of way; and in a way that only becomes ugl
 that you add.  It also moves management of the dependency out of the dependent file (the derived class) and into the
 build system, which just sounds wonky when you say it out loud.
 
-#### Option 2: Use external modules and use 'requires'
+### Option 2: Use external modules and use 'requires'
 
 Perfectly reasonable approach, but one that I haven't dug into here since I'm not using external modules.  Note that this
 suffers from some of the same challenges as option 3 (having to be explicit about id'ing dependencies in the code)
 
-#### Option 3: Use /// \<reference path="..."/>
+### Option 3: Use /// \<reference path="..."/>
 
 Similar to 'requires' with external modules, you can explicitly define the dependency in the source file and the compiler
 takes care of the ordering for you.
