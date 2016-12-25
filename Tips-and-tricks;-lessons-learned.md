@@ -93,4 +93,4 @@ glob.sync("**\*.ts");
 
 #### Still getting 'duplicate identifier' warnings and you'd swear you don't have a duplicate?
 
-Try disabling allowJs in the project's tsconfig.json file.  If that's set, then ambient typings are apparently also grabbed from built .js files in the folder.  Doesn't quite sound right when I say it, but that change made the difference for me, so give it a try.
+Try disabling allowJs in the project's tsconfig.json file.  If that's set, then ambient typings are apparently also grabbed from built .js files in the folder.  Doesn't quite sound right when I say it, but that change made the difference for me, so give it a try.  If that fixes it but you need to use allowJs (e.g. to include pre-existing js files in a bundle), then consider pushing compiled files to /dist instead of your source folder.
